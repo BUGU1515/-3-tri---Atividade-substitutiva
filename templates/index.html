@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<main class="container">
+  <img src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_160x56dp.png"
+       alt="Google Logo"
+       class="logo">
+
+  <form action="https://www.google.com/search" method="GET">
+    <div class="search-area">
+      <input type="text" name="q" class="search-box" placeholder="Pesquise no {{ site_name }}..." autofocus>
+    </div>
+    <div class="buttons">
+      <input type="submit" value="Pesquisa Google">
+      <input type="submit" name="btnI" value="Estou com sorte">
+    </div>
+  </form>
+</main>
+{% endblock %}

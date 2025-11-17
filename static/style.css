@@ -1,0 +1,126 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #fff;
+  color: #202124;
+}
+
+.links-topo {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  padding: 15px 25px;
+}
+
+.links-topo a {
+  color: #1a0dab;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.links-topo a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.logo {
+  width: 272px;
+  height: auto;
+  margin-bottom: 30px;
+}
+
+.search-area {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.search-box {
+  width: 560px;
+  max-width: 90%;
+  height: 44px;
+  border: 1px solid #dfe1e5;
+  border-radius: 24px;
+  padding: 0 15px;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.search-box:hover, .search-box:focus {
+  box-shadow: 0 1px 6px rgba(32, 33, 36, 0.28);
+  border-color: rgba(223,225,229,0);
+}
+
+.buttons {
+  margin-top: 28px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.buttons input {
+  background-color: #f8f9fa;
+  border: 1px solid #f8f9fa;
+  border-radius: 4px;
+  color: #3c4043;
+  font-size: 14px;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.buttons input:hover {
+  border: 1px solid #dadce0;
+  box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+}
+
+.container-advanced {
+  max-width: 700px;
+  margin: 100px auto;
+  padding: 0 20px;
+  text-align: left;
+}
+
+.container-advanced h2 {
+  color: #d93025;
+  font-weight: normal;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.container-advanced label {
+  display: block;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.container-advanced input[type="text"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #dfe1e5;
+  border-radius: 4px;
+}
+
+.container-advanced .buttons {
+  text-align: right;
+  margin-top: 20px;
+}
